@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Internal project handoff files (not part of the deployed website)
+/WEBSITE_AUDIT.md
+/output/
+/public/design-previews/
+/public/report-to-client.html
