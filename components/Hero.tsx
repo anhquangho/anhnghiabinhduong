@@ -16,46 +16,36 @@ export default function Hero({ onSelectLot }: HeroProps) {
     <section className="border-b border-[#E8DFD2] bg-[#FAF6F0] overflow-x-clip">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 lg:py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-10 items-start">
-          {/* LEFT SIDE: Top = Slogan & Headline, Bottom = Stepped Coverflow Slider */}
-          <div className="md:col-span-7 space-y-7">
-            {/* Top: Slogan & Headline */}
+          {/* LEFT SIDE: Intro label, lot slider, headline and details */}
+          <div className="min-w-0 md:col-span-7 space-y-5">
+            {/* Intro label, slider, headline and details */}
             <div className="space-y-4" data-reveal>
               <p className="text-sm sm:text-base font-medium text-[#8A5A33]">
                 ANH NGHĨA BÌNH DƯƠNG · Tư vấn bất động sản địa phương
               </p>
+              <div className="relative z-20 min-w-0 w-full overflow-hidden pt-1 pb-2" data-reveal>
+                <HeroCoverflowSlider lots={sliderLots} onSelectLot={onSelectLot} />
+              </div>
 
               <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1F1D1A] leading-[1.16] tracking-tight">
                 Tìm đất Bình Dương, chọn lô phù hợp với mình.
               </h1>
 
               <p className="text-base sm:text-lg text-[#6B655C] leading-relaxed max-w-2xl">
-                Anh Nghĩa chia sẻ thông tin rõ ràng, hỗ trợ anh chị tìm hiểu vị trí,
-                xem đất thực tế và tính khoản góp dự kiến. Hiện website đang giới thiệu
-                các lô tại Chánh Lưu, Bến Cát.
+                Website này do chính Anh Nghĩa sở hữu và trực tiếp quản lý. Mỗi lô có video thực tế riêng, giới thiệu thông tin thửa đất, sổ đỏ • vị trí để anh chị tiện kiểm tra trước khi đi xem.
               </p>
-
               {/* 3 quick facts */}
               <div className="grid grid-cols-1 sm:grid-cols-3 border-y border-[#E8DFD2] divide-y sm:divide-y-0 sm:divide-x divide-[#E8DFD2]">
                 <div className="py-2.5 sm:py-3 sm:pr-4">
-                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">
-                    Đang có lô tại Chánh Lưu
-                  </p>
+                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">Website chính chủ Anh Nghĩa</p>
                 </div>
                 <div className="py-2.5 sm:py-3 sm:px-4">
-                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">
-                    Thông tin theo từng lô
-                  </p>
+                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">Video thực tế riêng từng lô</p>
                 </div>
                 <div className="py-2.5 sm:py-3 sm:pl-4">
-                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">
-                    Hỗ trợ tính khoản góp
-                  </p>
+                  <p className="text-sm sm:text-base font-medium text-[#1F1D1A]">Thửa đất • sổ đỏ • vị trí</p>
                 </div>
               </div>
-            </div>
-
-            <div className="pt-1" data-reveal>
-              <HeroCoverflowSlider lots={sliderLots} onSelectLot={onSelectLot} />
             </div>
           </div>
 
@@ -74,12 +64,12 @@ export default function Hero({ onSelectLot }: HeroProps) {
                   height={1402}
                   loading="eager"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 33vw, 360px"
-                  className="absolute bottom-0 left-1/2 z-10 h-auto max-h-full w-[125%] max-w-none -translate-x-1/2 object-contain object-bottom lg:w-[120%]"
+                  className="absolute bottom-0 left-1/2 z-10 h-auto max-h-full w-full max-w-none -translate-x-1/2 object-contain object-bottom md:w-[120%] lg:w-[120%]"
                 />
               </div>
 
               <div className="brand-card space-y-1.5 border border-[#E8DFD2] bg-[#FFFFFF] p-4 shadow-sm sm:p-5">
-                <p className="inline-flex items-center gap-2 border border-[#E8DFD2] bg-[#FAF6F0] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#8A5A33] sm:text-[11px]">
+                <p className="inline-flex items-center gap-2 border border-[#E8DFD2] bg-[#FAF6F0] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-[38A5A33] sm:text-[11px]">
                   Tư vấn trực tiếp • Đồng hành xem đất
                 </p>
                 <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#1F1D1A]">
